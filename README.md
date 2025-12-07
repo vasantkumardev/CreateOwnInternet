@@ -1,16 +1,3 @@
-Nice project. You’re basically building a tiny, portable “offline internet” / intranet. Let’s do two things:
-
-1. **Clean up + improve your content & links** (so you can reuse in a post/video description)
-2. **Give you a practical step-by-step build plan**
-
----
-
-## 1. Cleaned-up content (for your post / README / video description)
-
-You can copy-paste and tweak this:
-
----
-
 ### Building My Own Portable Offline “Internet”
 
 I’m putting together a portable, self-contained network that works **without the global internet**. Think of it as a tiny “internet in a box” with local services: chat, file sharing, media, docs, and even long-range radios.
